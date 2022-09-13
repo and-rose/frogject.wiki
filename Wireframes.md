@@ -52,6 +52,6 @@ Matches/Messaging Screen - Report User Form
 <img src="https://user-images.githubusercontent.com/37040406/189914583-c5c6c9ae-f5a8-4fca-bef1-54de72fbeeaf.png" width="180"></br>
 
 Reported User Home Screen - RE:GROUP Process Notification
-<img src="https://user-images.githubusercontent.com/37040406/189914614-27ecf2bc-7efa-43c6-8efe-1b872d9de276.png"width="180"></br>
+<img src="https://user-images.githubusercontent.com/37040406/189914614-27ecf2bc-7efa-43c6-8efe-1b872d9de276.png" width="180"></br>
 
 
