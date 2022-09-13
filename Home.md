@@ -4,4 +4,8 @@ Welcome to the frogject wiki!
 
 [Storyboards](https://github.com/and-rose/frogject/wiki/Storyboard)
 
+[User Flow](https://github.com/and-rose/frogject/wiki/User-Flow)
+
+[User Scenarios](https://github.com/and-rose/frogject/wiki/User-Scenarios)
+
 [Wireframes](https://github.com/and-rose/frogject/wiki/Wireframes)
