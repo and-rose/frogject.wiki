@@ -2,9 +2,9 @@
 
 Welcome Screen
 <img src="https://user-images.githubusercontent.com/37040406/189913906-f62ada97-f71b-49f0-a817-103876a5bc36.png" height="280">
-
+<img src="https://user-images.githubusercontent.com/37040406/189913990-09a8b329-3ddc-4944-9837-0be6f9ace8c8.png" height="280">
 Login Screen
-![Logo Loading Screen](https://user-images.githubusercontent.com/37040406/189913990-09a8b329-3ddc-4944-9837-0be6f9ace8c8.png)
+
 
 Setup Screen 1 - Personal Details 
 ![Setup Screen 1](https://user-images.githubusercontent.com/37040406/189914035-630a5504-cecc-496f-96bb-6001290322ca.png)
