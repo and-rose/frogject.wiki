@@ -18,38 +18,75 @@ Setup Screen 3 - Learning RE:GROUP's Values
 Setup Screen 4 - Acknowledging RE:GROUP's Values
 <img src="https://user-images.githubusercontent.com/37040406/189914077-40f87e89-1cd6-4c8f-bf85-3eae5000ab53.png" width="180"></br>
 
+
+
+
 Home Screen
 <img src="https://user-images.githubusercontent.com/37040406/189914200-2c21b651-df24-4d6c-85e7-4d34284473cc.png" width="180"></br>
+
+
+
 
 Profile Screen
 <img src="https://user-images.githubusercontent.com/37040406/189914263-5ca4d321-39f7-4546-8045-88fd9b5170aa.png" width="180"></br>
 
+
+
+
 Profile Screen - Edit Profile
 <img src="https://user-images.githubusercontent.com/37040406/189914306-62d1a521-8297-4618-ba0e-663b088f1442.png" width="180"></br>
+
+
+
 
 Profile Screen - Preview Profile
 <img src="https://user-images.githubusercontent.com/37040406/189914328-51feddc2-4323-485b-949c-9959f1520d04.png" width="180"></br>
 
+
+
+
 Profile Screen - Preview Profile
 <img src="https://user-images.githubusercontent.com/37040406/189914382-839ae069-d4e3-4829-946d-d094df2df1a0.png" width="180"></br>
+
+
+
 
 Swiping Screen - You've Been Grouped!
 <img src="https://user-images.githubusercontent.com/37040406/189914399-2d0d49de-6048-4283-81e4-40a90fb672a6.png" width="180"></br>
 
+
+
+
 Matches/Messaging Screen
 <img src="https://user-images.githubusercontent.com/37040406/189914468-b56baf29-fa15-46bf-90d3-a3c26a12c971.png" width="180"></br>
+
+
+
 
 Matches/Messaging Screen - Report User, Method 1
 <img src="https://user-images.githubusercontent.com/37040406/189914503-293cbe5f-891e-4418-9e80-f1d8547e3593.png" width="180"></br>
 
+
+
+
 Matches/Messaging Screen - Private Message
 <img src="https://user-images.githubusercontent.com/37040406/189914532-af5dd2ea-ceed-4779-a0e4-a70db7dae81a.png" width="180"></br>
+
+
+
 
 Matches/Messaging Screen - Report User, Method 2
 <img src="https://user-images.githubusercontent.com/37040406/189914567-73654176-875b-4ea7-91d8-13bf7ea5f52b.png" width="180"></br>
 
+
+
+
 Matches/Messaging Screen - Report User Form
 <img src="https://user-images.githubusercontent.com/37040406/189914583-c5c6c9ae-f5a8-4fca-bef1-54de72fbeeaf.png" width="180"></br>
+
+
+
+
 
 Reported User Home Screen - RE:GROUP Process Notification
 <img src="https://user-images.githubusercontent.com/37040406/189914614-27ecf2bc-7efa-43c6-8efe-1b872d9de276.png" width="180"></br>
