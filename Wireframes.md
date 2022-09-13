@@ -1,56 +1,57 @@
 [Figma Wireframes Link](https://www.figma.com/file/x1wxzxDwgSpDMbLqhwhy0r/Wireframes?node-id=0%3A1)
+[Scroll to see the Wireframes]
 
-
+# Welcome Screen
 ![Welcome Screen](https://user-images.githubusercontent.com/37040406/189913906-f62ada97-f71b-49f0-a817-103876a5bc36.png)
-_Welcome Screen_
 
+#Login Screen
 ![Logo Loading Screen](https://user-images.githubusercontent.com/37040406/189913990-09a8b329-3ddc-4944-9837-0be6f9ace8c8.png)
-_Login Screen_
 
+# Setup Screen 1 - Personal Details 
 ![Setup Screen 1](https://user-images.githubusercontent.com/37040406/189914035-630a5504-cecc-496f-96bb-6001290322ca.png)
-_Setup Screen 1 - Personal Details_
 
+# Setup Screen 2 - Basic Info/Personal Interests
 ![Setup Screen 2](https://user-images.githubusercontent.com/37040406/189914048-027a2155-176a-48e8-b3ac-6c45f9399fff.png)
-_Setup Screen 2 - Basic Info/Personal Interests_
 
+# Setup Screen 3 - Learning RE:GROUP's Values
 ![Setup Screen 3](https://user-images.githubusercontent.com/37040406/189914071-7719c7db-685a-43ff-a668-5b7c47594476.png)
-_Setup Screen 3 - Learning RE:GROUP's Values_ 
 
+# Setup Screen 4 - Acknowledging RE:GROUP's Values
 ![Setup Screen 4](https://user-images.githubusercontent.com/37040406/189914077-40f87e89-1cd6-4c8f-bf85-3eae5000ab53.png)
-_Setup Screen 4 - Acknowledging RE:GROUP's Values_
 
+# Home Screen
 ![Dashboard](https://user-images.githubusercontent.com/37040406/189914200-2c21b651-df24-4d6c-85e7-4d34284473cc.png)
-_Home Screen_
 
+# Profile Screen
 ![Profile](https://user-images.githubusercontent.com/37040406/189914263-5ca4d321-39f7-4546-8045-88fd9b5170aa.png)
-_Profile Screen_
 
+# Profile Screen - Edit Profile
 ![Profile - Edit](https://user-images.githubusercontent.com/37040406/189914306-62d1a521-8297-4618-ba0e-663b088f1442.png)
-_Profile Screen - Edit Profile_
 
+# Profile Screen - Preview Profile
 ![Profile - Preview](https://user-images.githubusercontent.com/37040406/189914328-51feddc2-4323-485b-949c-9959f1520d04.png)
-_Profile Screen - Preview Profile_
 
+# Profile Screen - Preview Profile
 ![Swiping Screen v1](https://user-images.githubusercontent.com/37040406/189914382-839ae069-d4e3-4829-946d-d094df2df1a0.png)
-_Profile Screen - Preview Profile_
 
+# Swiping Screen - You've Been Grouped!
 ![Swiping Screen - Matched](https://user-images.githubusercontent.com/37040406/189914399-2d0d49de-6048-4283-81e4-40a90fb672a6.png)
-_Swiping Screen - You've Been Grouped!_
 
+Matches/Messaging Screen
 ![Matches](https://user-images.githubusercontent.com/37040406/189914468-b56baf29-fa15-46bf-90d3-a3c26a12c971.png)
-_Matches/Messaging Screen_
 
+# Matches/Messaging Screen - Report User, Method 1
 ![Matches - Report User 1](https://user-images.githubusercontent.com/37040406/189914503-293cbe5f-891e-4418-9e80-f1d8547e3593.png)
-_Matches/Messaging Screen - Report User, Method 1_
 
+# Matches/Messaging Screen - Private Message
 ![Matches - Private Message](https://user-images.githubusercontent.com/37040406/189914532-af5dd2ea-ceed-4779-a0e4-a70db7dae81a.png)
-_Matches/Messaging Screen - Private Message_
 
+# Matches/Messaging Screen - Report User, Method 2
 ![Matches - Report User 2](https://user-images.githubusercontent.com/37040406/189914567-73654176-875b-4ea7-91d8-13bf7ea5f52b.png)
-_Matches/Messaging Screen - Report User, Method 2_
 
+# Matches/Messaging Screen - Report User Form
 ![Matches - Report User 3](https://user-images.githubusercontent.com/37040406/189914583-c5c6c9ae-f5a8-4fca-bef1-54de72fbeeaf.png)
-_Matches/Messaging Screen - Report User Form_
 
+# Reported User Home Screen - RE:GROUP Process Notification
 ![Dashboard - RGP 1](https://user-images.githubusercontent.com/37040406/189914614-27ecf2bc-7efa-43c6-8efe-1b872d9de276.png)
-_Reported User Home Screen - RE:GROUP Process Notification_
+
