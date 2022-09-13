@@ -1,10 +1,4 @@
-  _____                      _____                    
- |_   _|__  __ _ _ __ ___   |  ___| __ ___   __ _ ___ 
-   | |/ _ \/ _` | '_ ` _ \  | |_ | '__/ _ \ / _` / __|
-   | |  __/ (_| | | | | | | |  _|| | | (_) | (_| \__ \
-   |_|\___|\__,_|_| |_| |_| |_|  |_|  \___/ \__, |___/
-                                            |___/       
-Welcome to the frogject wiki!
+# Welcome to the Frogject wiki!
 
 [Interviews Findings](https://github.com/and-rose/frogject/wiki/Interview-Findings)
 
@@ -15,3 +9,13 @@ Welcome to the frogject wiki!
 [User Scenarios](https://github.com/and-rose/frogject/wiki/User-Scenarios)
 
 [Wireframes](https://github.com/and-rose/frogject/wiki/Wireframes)
+
+
+
+
+  _____                      _____                    
+ |_   _|__  __ _ _ __ ___   |  ___| __ ___   __ _ ___ 
+   | |/ _ \/ _` | '_ ` _ \  | |_ | '__/ _ \ / _` / __|
+   | |  __/ (_| | | | | | | |  _|| | | (_) | (_| \__ \
+   |_|\___|\__,_|_| |_| |_| |_|  |_|  \___/ \__, |___/
+                                            |___/   
