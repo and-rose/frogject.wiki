@@ -46,3 +46,5 @@ Specifically, RE:GROUP is similar to a matchmaking application, but with feature
 ## Interviewee 6 - (Name)
 
 # Interview Findings and Analysis
+
+# Affinity Diagram
