@@ -9,3 +9,5 @@
 [User Scenarios](https://github.com/and-rose/frogject/wiki/User-Scenarios)
 
 [Wireframes](https://github.com/and-rose/frogject/wiki/Wireframes)
+
+[Initial Interviews: Affinity Diagram ](https://github.com/and-rose/frogject/wiki/Initial-Interviews:-Affinity-Diagram)
