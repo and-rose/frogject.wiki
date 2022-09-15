@@ -2,7 +2,7 @@
 
 [Interviews Findings](https://github.com/and-rose/frogject/wiki/Interview-Findings)
 
-[Storyboards](https://github.com/and-rose/frogject/wiki/Storyboard)
+[Storyboards](https://github.com/and-rose/frogject/wiki/Storyboards)
 
 [User Flow](https://github.com/and-rose/frogject/wiki/User-Flow)
 
