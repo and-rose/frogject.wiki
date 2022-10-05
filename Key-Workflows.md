@@ -1,5 +1,3 @@
-# Key Workflows
-
 ## Onboarding
 
 The initial process of acquiring user data to inform the match-up process. 
