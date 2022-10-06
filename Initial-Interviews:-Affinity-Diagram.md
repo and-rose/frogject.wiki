@@ -1,1 +1,0 @@
-[Link to Affinity Diagram ](https://miro.com/app/board/uXjVPY_EXRI=/?share_link_id=580639297444)
