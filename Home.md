@@ -1,13 +1,11 @@
-# Welcome to the Frogject wiki!
+# Welcome to the Frogject GitHub Wiki
 
-[Interviews Findings](https://github.com/and-rose/frogject/wiki/Interview-Findings)
+[1. Conference Poster & Promotional Material](https://github.com/and-rose/frogject/wiki/1.-Conference-poster-&-Promotional-Material)
 
-[Storyboards](https://github.com/and-rose/frogject/wiki/Storyboards)
+[2. Link to the prototype](https://github.com/and-rose/frogject/wiki/2.-Link-to-the-prototype)
 
-[User Flow](https://github.com/and-rose/frogject/wiki/User-Flow)
+[3. Summary](https://github.com/and-rose/frogject/wiki/3.-Summary)
 
-[User Scenarios](https://github.com/and-rose/frogject/wiki/User-Scenarios)
+[4. Process](https://github.com/and-rose/frogject/wiki/4.-Process)
 
-[Wireframes](https://github.com/and-rose/frogject/wiki/Wireframes)
-
-[Initial Interviews: Affinity Diagram ](https://github.com/and-rose/frogject/wiki/Initial-Interviews:-Affinity-Diagram)
+[5. The Frogject Team](https://github.com/and-rose/frogject/wiki/5.-The-Team)
