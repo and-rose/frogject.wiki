@@ -6,6 +6,6 @@
 
 [3. Summary](https://github.com/and-rose/frogject/wiki/3.-Summary)
 
-[4. Design Process Overview](https://github.com/and-rose/frogject/wiki/4.-Process-(Design-Process-Overview)
+[4. Design Process Overview](https://github.com/and-rose/frogject/wiki/4.-Design-Process-Overview)
 
 [5. The Frogject Team](https://github.com/and-rose/frogject/wiki/5.-The-Team)
