@@ -1,4 +1,4 @@
-# Welcome to the Frogject GitHub Wiki 🐸
+# 🐸 Welcome to the Frogject GitHub Wiki 🐸
 
 [1. Conference Poster & Promotional Material](https://github.com/and-rose/frogject/wiki/1.-Conference-Poster-&-Promotional-Material)
 
